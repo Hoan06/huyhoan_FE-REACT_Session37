@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Hoàn đẹp trai",
+      "age": 19,
+      "grade": "CNTT2"
+    },
+    {
+      "id": "2",
+      "name": "Dũng xấu vc",
+      "age": 19,
+      "grade": "CNTT1"
+    },
+    {
+      "id": "3",
+      "name": "Hoàn handsome",
+      "age": 19,
+      "grade": "CNTT2"
+    },
+    {
+      "id": "4",
+      "name": "Dũng be fool",
+      "age": 19,
+      "grade": "CNTT1"
+    }
+  ]
+}
